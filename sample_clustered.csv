@@ -1,0 +1,49 @@
+utterance,semantic_tag,cluster_global,cluster_local,intent_candidate
+I forgot my password,auth,C0004,0,auth__my_not_login
+Unable to login to my account,auth,C0004,0,auth__my_not_login
+OTP not received,auth,C0004,0,auth__my_not_login
+Account locked after failed attempts,auth,C0004,0,auth__my_not_login
+How to reset username,auth,C0004,0,auth__my_not_login
+Sign in link expired,auth,C0004,0,auth__my_not_login
+Two factor code not working,auth,C0004,0,auth__my_not_login
+Can I change registered mobile number,auth,C0004,0,auth__my_not_login
+Login page keeps loading,auth,C0004,0,auth__my_not_login
+I cannot verify my email,auth,C0004,0,auth__my_not_login
+Need help with MFA setup,auth,C0004,0,auth__my_not_login
+Session timed out repeatedly,auth,C0004,0,auth__my_not_login
+I was charged twice this month,billing,C0001,0,billing__payment_premium_date
+Why is my premium higher now,billing,C0001,0,billing__payment_premium_date
+Need invoice copy for January,billing,C0001,0,billing__payment_premium_date
+How do I update my payment method,billing,C0001,0,billing__payment_premium_date
+Autopay failed and policy payment is pending,billing,C0001,0,billing__payment_premium_date
+Can I pay my premium in installments,billing,C0001,0,billing__payment_premium_date
+Refund status for overpayment,billing,C0001,0,billing__payment_premium_date
+I need billing statement email,billing,C0001,0,billing__payment_premium_date
+Payment due date changed?,billing,C0001,0,billing__payment_premium_date
+Credit card expired how to pay,billing,C0001,0,billing__payment_premium_date
+Can I switch to annual payment,billing,C0001,0,billing__payment_premium_date
+Premium debit happened on wrong date,billing,C0001,0,billing__payment_premium_date
+What is my claim status,claims,C0002,0,claims__claim_denied_how
+How long does claim approval take,claims,C0002,0,claims__claim_denied_how
+I want to submit a new claim,claims,C0002,0,claims__claim_denied_how
+Claim denied need reason,claims,C0002,0,claims__claim_denied_how
+Where do I upload claim documents,claims,C0002,0,claims__claim_denied_how
+Reimbursement claim not received,claims,C0002,0,claims__claim_denied_how
+Can I reopen closed claim,claims,C0002,0,claims__claim_denied_how
+Need claim number for hospital visit,claims,C0002,0,claims__claim_denied_how
+Track my recent dental claim,claims,C0002,0,claims__claim_denied_how
+Why is claim pending review,claims,C0002,0,claims__claim_denied_how
+Out of network claim process,claims,C0002,0,claims__claim_denied_how
+How to appeal denied claim,claims,C0002,0,claims__claim_denied_how
+Find cardiologist near me,provider_search,C0003,0,provider_search__network_in_in_network
+Is Dr Patel in network,provider_search,C0003,0,provider_search__network_in_in_network
+Need hospital list in Pune,provider_search,C0003,0,provider_search__network_in_in_network
+Search dermatologist with evening slots,provider_search,C0003,0,provider_search__network_in_in_network
+Closest in-network lab,provider_search,C0003,0,provider_search__network_in_in_network
+Find female gynecologist in network,provider_search,C0003,0,provider_search__network_in_in_network
+Which clinics accept my plan,provider_search,C0003,0,provider_search__network_in_in_network
+Need pediatrician under my policy,provider_search,C0003,0,provider_search__network_in_in_network
+In-network physiotherapy center,provider_search,C0003,0,provider_search__network_in_in_network
+Doctor availability this weekend,provider_search,C0003,0,provider_search__network_in_in_network
+Network pharmacy near Hinjewadi,provider_search,C0003,0,provider_search__network_in_in_network
+Can you share specialist directory,provider_search,C0003,0,provider_search__network_in_in_network

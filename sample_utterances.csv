@@ -1,0 +1,49 @@
+utterance,semantic_tag
+I was charged twice this month,billing
+Why is my premium higher now,billing
+Need invoice copy for January,billing
+How do I update my payment method,billing
+Autopay failed and policy payment is pending,billing
+Can I pay my premium in installments,billing
+Refund status for overpayment,billing
+I need billing statement email,billing
+Payment due date changed?,billing
+Credit card expired how to pay,billing
+Can I switch to annual payment,billing
+Premium debit happened on wrong date,billing
+What is my claim status,claims
+How long does claim approval take,claims
+I want to submit a new claim,claims
+Claim denied need reason,claims
+Where do I upload claim documents,claims
+Reimbursement claim not received,claims
+Can I reopen closed claim,claims
+Need claim number for hospital visit,claims
+Track my recent dental claim,claims
+Why is claim pending review,claims
+Out of network claim process,claims
+How to appeal denied claim,claims
+Find cardiologist near me,provider_search
+Is Dr Patel in network,provider_search
+Need hospital list in Pune,provider_search
+Search dermatologist with evening slots,provider_search
+Closest in-network lab,provider_search
+Find female gynecologist in network,provider_search
+Which clinics accept my plan,provider_search
+Need pediatrician under my policy,provider_search
+In-network physiotherapy center,provider_search
+Doctor availability this weekend,provider_search
+Network pharmacy near Hinjewadi,provider_search
+Can you share specialist directory,provider_search
+I forgot my password,auth
+Unable to login to my account,auth
+OTP not received,auth
+Account locked after failed attempts,auth
+How to reset username,auth
+Sign in link expired,auth
+Two factor code not working,auth
+Can I change registered mobile number,auth
+Login page keeps loading,auth
+I cannot verify my email,auth
+Need help with MFA setup,auth
+Session timed out repeatedly,auth

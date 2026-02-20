@@ -1,0 +1,5 @@
+cluster_global,semantic_tag,cluster_local,intent_candidate,cluster_size,top_keywords,sample_utterance
+C0004,auth,0,auth__my_not_login,12,"my, not, login, account, to",I forgot my password
+C0001,billing,0,billing__payment_premium_date,12,"payment, premium, date, for, need",I was charged twice this month
+C0002,claims,0,claims__claim_denied_how,12,"claim, denied, how, to, my",What is my claim status
+C0003,provider_search,0,provider_search__network_in_in_network,12,"network, in, in network, near, my",Find cardiologist near me

@@ -1,0 +1,198 @@
+<html><head><meta charset='utf-8'><title>Intent Clustering Report</title>
+<style>body{font-family:Arial;padding:24px} table{border-collapse:collapse;margin:12px 0} th,td{border:1px solid #ddd;padding:8px} th{background:#f3f3f3}</style>
+</head><body>
+<h1>Intent Clustering Report</h1>
+<h2>Run Metrics</h2><table>
+<tr><th>input_file</th><td>prod\sample_1000.csv</td></tr>
+<tr><th>output_dir</th><td>prod\_tmp_smoke</td></tr>
+<tr><th>provider</th><td>huggingface</td></tr>
+<tr><th>embedding_model</th><td>BAAI/bge-base-en-v1.5</td></tr>
+<tr><th>clusterer_requested</th><td>kmeans</td></tr>
+<tr><th>use_umap</th><td>False</td></tr>
+<tr><th>total_rows</th><td>1000</td></tr>
+<tr><th>semantic_tags</th><td>10</td></tr>
+<tr><th>total_clusters_non_noise</th><td>10</td></tr>
+<tr><th>total_noise_rows</th><td>0</td></tr>
+<tr><th>noise_ratio</th><td>0.0</td></tr>
+<tr><th>runtime_seconds</th><td>0.16</td></tr>
+</table>
+<h2>Noise Ratio by Semantic Tag</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>semantic_tag</th>
+      <th>rows</th>
+      <th>noise_rows</th>
+      <th>noise_ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>benefits_coverage</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>billing</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>care_management</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>claims_status</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>eligibility_enrollment</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>login_auth</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>member_id_card</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>pharmacy_rx</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>prior_authorization</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>provider_search</td>
+      <td>100</td>
+      <td>0</td>
+      <td>0.0</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Top Clusters</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster_global</th>
+      <th>semantic_tag</th>
+      <th>intent_candidate</th>
+      <th>cluster_size</th>
+      <th>top_keywords</th>
+      <th>sample_1</th>
+      <th>clusterer_used</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C00009</td>
+      <td>benefits_coverage</td>
+      <td>benefits_coverage__is_for_what_is</td>
+      <td>100</td>
+      <td>is, for, what is, what, my, does</td>
+      <td>what is out of pocket max remaining</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00008</td>
+      <td>billing</td>
+      <td>billing__for_my_payment</td>
+      <td>100</td>
+      <td>for, my, payment, need invoice, invoice copy, copy</td>
+      <td>i was charged $89 for january</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00002</td>
+      <td>care_management</td>
+      <td>care_management__care_for_plan</td>
+      <td>100</td>
+      <td>care, for, plan, care plan, need, manager</td>
+      <td>need nurse callback for medication plan</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00001</td>
+      <td>claims_status</td>
+      <td>claims_status__claim_for_is</td>
+      <td>100</td>
+      <td>claim, for, is, denied, for claim, why</td>
+      <td>reimbursement for visit on 2026-02-02 not received today</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00007</td>
+      <td>eligibility_enrollment</td>
+      <td>eligibility_enrollment__enrollment_for_date_for</td>
+      <td>100</td>
+      <td>enrollment, for, date for, date, dependent, coverage</td>
+      <td>special enrollment period details</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00004</td>
+      <td>login_auth</td>
+      <td>login_auth__not_account_my</td>
+      <td>100</td>
+      <td>not, account, my, to, two factor, code</td>
+      <td>otp not received on my phone</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00003</td>
+      <td>member_id_card</td>
+      <td>member_id_card__card_id_card_my</td>
+      <td>100</td>
+      <td>card, id card, my, member id, member, lost</td>
+      <td>update mailing address for id card</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00006</td>
+      <td>pharmacy_rx</td>
+      <td>pharmacy_rx__prescription_for_to</td>
+      <td>100</td>
+      <td>prescription, for, to, pharmacy, refill, of mail</td>
+      <td>how to transfer prescription to another pharmacy</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00005</td>
+      <td>prior_authorization</td>
+      <td>prior_authorization__auth_pre_auth_pre</td>
+      <td>100</td>
+      <td>auth, pre auth, pre, can, prior, for</td>
+      <td>pre auth denied what can i do today</td>
+      <td>single-cluster</td>
+    </tr>
+    <tr>
+      <td>C00010</td>
+      <td>provider_search</td>
+      <td>provider_search__for_in_network</td>
+      <td>100</td>
+      <td>for, in, network, in network, provider, specialist</td>
+      <td>closest in-network lab around chicago</td>
+      <td>single-cluster</td>
+    </tr>
+  </tbody>
+</table>
+</body></html>

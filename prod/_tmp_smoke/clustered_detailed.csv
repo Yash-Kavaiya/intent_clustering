@@ -1,0 +1,1001 @@
+utterance,semantic_tag,clean_utterance,cluster_global,cluster_local,intent_candidate,cluster_prob,is_noise
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for mri,benefits_coverage,is prior authorization needed for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance urgently,benefits_coverage,check deductible balance urgently,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for telehealth,benefits_coverage,is prior authorization needed for telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for ct scan,benefits_coverage,what is copay for ct scan,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for mri,benefits_coverage,is prior authorization needed for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for mri in february,benefits_coverage,coverage details for mri in february,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for telehealth in february,benefits_coverage,coverage details for telehealth in february,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for ct scan in february,benefits_coverage,coverage details for ct scan in february,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mri,benefits_coverage,does policy include preventive mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover mri,benefits_coverage,does my plan cover mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover physical therapy,benefits_coverage,does my plan cover physical therapy,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is physical therapy covered for dependents urgently,benefits_coverage,is physical therapy covered for dependents urgently,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive telehealth,benefits_coverage,does policy include preventive telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mri,benefits_coverage,what is copay for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mri,benefits_coverage,does policy include preventive mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover ct scan asap,benefits_coverage,does my plan cover ct scan asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover physical therapy,benefits_coverage,does my plan cover physical therapy,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover telehealth,benefits_coverage,does my plan cover telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover telehealth today,benefits_coverage,does my plan cover telehealth today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive telehealth,benefits_coverage,does policy include preventive telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for mri in april today,benefits_coverage,coverage details for mri in april today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover ct scan,benefits_coverage,does my plan cover ct scan,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for telehealth,benefits_coverage,is prior authorization needed for telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for physical therapy urgently,benefits_coverage,what is copay for physical therapy urgently,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mental health visit,benefits_coverage,what is copay for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mri,benefits_coverage,what is copay for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mental health visit,benefits_coverage,what is copay for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is ct scan covered for dependents today,benefits_coverage,is ct scan covered for dependents today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive telehealth,benefits_coverage,does policy include preventive telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is mental health visit covered for dependents,benefits_coverage,is mental health visit covered for dependents,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage asap,benefits_coverage,difference between in-network and out-of-network coverage asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover mental health visit,benefits_coverage,does my plan cover mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary asap,benefits_coverage,send my benefit summary asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is physical therapy covered for dependents,benefits_coverage,is physical therapy covered for dependents,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mental health visit,benefits_coverage,what is copay for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for telehealth,benefits_coverage,what is copay for telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is physical therapy covered for dependents today,benefits_coverage,is physical therapy covered for dependents today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for mental health visit,benefits_coverage,is prior authorization needed for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mental health visit asap,benefits_coverage,does policy include preventive mental health visit asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover mri,benefits_coverage,does my plan cover mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining please,benefits_coverage,what is out of pocket max remaining please,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover physical therapy,benefits_coverage,does my plan cover physical therapy,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mental health visit,benefits_coverage,does policy include preventive mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mri,benefits_coverage,what is copay for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage urgently,benefits_coverage,difference between in-network and out-of-network coverage urgently,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for telehealth asap,benefits_coverage,is prior authorization needed for telehealth asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for mri,benefits_coverage,what is copay for mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for physical therapy today,benefits_coverage,is prior authorization needed for physical therapy today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining,benefits_coverage,what is out of pocket max remaining,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for mental health visit,benefits_coverage,is prior authorization needed for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive ct scan,benefits_coverage,does policy include preventive ct scan,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is mri covered for dependents,benefits_coverage,is mri covered for dependents,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+difference between in-network and out-of-network coverage,benefits_coverage,difference between in-network and out-of-network coverage,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for ct scan in april,benefits_coverage,coverage details for ct scan in april,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for mental health visit in march,benefits_coverage,coverage details for mental health visit in march,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for telehealth,benefits_coverage,what is copay for telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive telehealth asap,benefits_coverage,does policy include preventive telehealth asap,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining today,benefits_coverage,what is out of pocket max remaining today,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for mental health visit,benefits_coverage,is prior authorization needed for mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for mental health visit in april please,benefits_coverage,coverage details for mental health visit in april please,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mental health visit,benefits_coverage,does policy include preventive mental health visit,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for telehealth,benefits_coverage,what is copay for telehealth,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+coverage details for ct scan in january,benefits_coverage,coverage details for ct scan in january,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does policy include preventive mri,benefits_coverage,does policy include preventive mri,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is physical therapy covered for dependents,benefits_coverage,is physical therapy covered for dependents,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is copay for ct scan,benefits_coverage,what is copay for ct scan,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+what is out of pocket max remaining urgently,benefits_coverage,what is out of pocket max remaining urgently,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+does my plan cover physical therapy,benefits_coverage,does my plan cover physical therapy,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+send my benefit summary,benefits_coverage,send my benefit summary,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+is prior authorization needed for ct scan,benefits_coverage,is prior authorization needed for ct scan,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+check deductible balance,benefits_coverage,check deductible balance,C00009,0,benefits_coverage__is_for_what_is,1.0,False
+i was charged $89 for january,billing,i was charged 89 for january,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to quarterly,billing,can i switch billing cycle to quarterly,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for april,billing,i was charged 45 for april,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for february,billing,need invoice copy for february,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for march,billing,need invoice copy for march,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to debit card,billing,how can i update payment method to debit card,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for march,billing,need invoice copy for march,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for january asap,billing,i was charged 45 for january asap,C00008,0,billing__for_my_payment,1.0,False
+i was charged $210 for february,billing,i was charged 210 for february,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date asap,billing,when is my next premium due date asap,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for may,billing,need invoice copy for may,C00008,0,billing__for_my_payment,1.0,False
+why is my premium higher this month,billing,why is my premium higher this month,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for may,billing,need invoice copy for may,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to debit card,billing,how can i update payment method to debit card,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+autopay failed and my payment is failed,billing,autopay failed and my payment is failed,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+why is my premium different than last month,billing,why is my premium different than last month,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday today,billing,did my payment go through yesterday today,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date,billing,when is my next premium due date,C00008,0,billing__for_my_payment,1.0,False
+why is my premium higher this month,billing,why is my premium higher this month,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for february,billing,need invoice copy for february,C00008,0,billing__for_my_payment,1.0,False
+autopay failed and my payment is under review asap,billing,autopay failed and my payment is under review asap,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+why is my premium different than last month,billing,why is my premium different than last month,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for may,billing,need invoice copy for may,C00008,0,billing__for_my_payment,1.0,False
+why is my premium different than last month,billing,why is my premium different than last month,C00008,0,billing__for_my_payment,1.0,False
+i was charged $210 for february,billing,i was charged 210 for february,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to quarterly,billing,can i switch billing cycle to quarterly,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+i was charged $60 for february urgently,billing,i was charged 60 for february urgently,C00008,0,billing__for_my_payment,1.0,False
+autopay failed and my payment is failed,billing,autopay failed and my payment is failed,C00008,0,billing__for_my_payment,1.0,False
+autopay failed and my payment is failed asap,billing,autopay failed and my payment is failed asap,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for february,billing,need invoice copy for february,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to monthly,billing,can i switch billing cycle to monthly,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to monthly,billing,can i switch billing cycle to monthly,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to monthly,billing,can i switch billing cycle to monthly,C00008,0,billing__for_my_payment,1.0,False
+refund status for overpayment of $89,billing,refund status for overpayment of 89,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date,billing,when is my next premium due date,C00008,0,billing__for_my_payment,1.0,False
+autopay failed and my payment is failed,billing,autopay failed and my payment is failed,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for january urgently,billing,need invoice copy for january urgently,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+why is my premium more than expected,billing,why is my premium more than expected,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to quarterly,billing,can i switch billing cycle to quarterly,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for may,billing,need invoice copy for may,C00008,0,billing__for_my_payment,1.0,False
+why is my premium higher this month today,billing,why is my premium higher this month today,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for january,billing,need invoice copy for january,C00008,0,billing__for_my_payment,1.0,False
+i was charged $60 for january,billing,i was charged 60 for january,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to monthly,billing,can i switch billing cycle to monthly,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to bank account today,billing,how can i update payment method to bank account today,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to annual please,billing,can i switch billing cycle to annual please,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to bank account urgently,billing,how can i update payment method to bank account urgently,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date,billing,when is my next premium due date,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date urgently,billing,when is my next premium due date urgently,C00008,0,billing__for_my_payment,1.0,False
+refund status for overpayment of $45,billing,refund status for overpayment of 45,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for march,billing,need invoice copy for march,C00008,0,billing__for_my_payment,1.0,False
+refund status for overpayment of $120 asap,billing,refund status for overpayment of 120 asap,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for january,billing,need invoice copy for january,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to monthly,billing,can i switch billing cycle to monthly,C00008,0,billing__for_my_payment,1.0,False
+why is my premium higher this month,billing,why is my premium higher this month,C00008,0,billing__for_my_payment,1.0,False
+can i switch billing cycle to quarterly today,billing,can i switch billing cycle to quarterly today,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date today,billing,when is my next premium due date today,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to debit card,billing,how can i update payment method to debit card,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date,billing,when is my next premium due date,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for march,billing,i was charged 45 for march,C00008,0,billing__for_my_payment,1.0,False
+i was charged $60 for january,billing,i was charged 60 for january,C00008,0,billing__for_my_payment,1.0,False
+why is my premium higher this month,billing,why is my premium higher this month,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for april,billing,i was charged 45 for april,C00008,0,billing__for_my_payment,1.0,False
+i was charged $210 for april please,billing,i was charged 210 for april please,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+when is my next premium due date,billing,when is my next premium due date,C00008,0,billing__for_my_payment,1.0,False
+how can i update payment method to bank account,billing,how can i update payment method to bank account,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for february please,billing,i was charged 45 for february please,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+refund status for overpayment of $210 urgently,billing,refund status for overpayment of 210 urgently,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for february,billing,need invoice copy for february,C00008,0,billing__for_my_payment,1.0,False
+did my payment go through yesterday,billing,did my payment go through yesterday,C00008,0,billing__for_my_payment,1.0,False
+i was charged $45 for april today,billing,i was charged 45 for april today,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for may,billing,need invoice copy for may,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for april,billing,need invoice copy for april,C00008,0,billing__for_my_payment,1.0,False
+need invoice copy for april,billing,need invoice copy for april,C00008,0,billing__for_my_payment,1.0,False
+why is my premium different than last month,billing,why is my premium different than last month,C00008,0,billing__for_my_payment,1.0,False
+billing statement not received by email,billing,billing statement not received by email,C00008,0,billing__for_my_payment,1.0,False
+why is my premium different than last month,billing,why is my premium different than last month,C00008,0,billing__for_my_payment,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for asthma,care_management,need a care manager for asthma,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for heart failure,care_management,need a care manager for heart failure,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for diabetes,care_management,need a care manager for diabetes,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals please,care_management,request care coordination for specialist referrals please,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals,care_management,request care coordination for specialist referrals,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for arthritis please,care_management,need a care manager for arthritis please,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for heart failure,care_management,need a care manager for heart failure,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals,care_management,request care coordination for specialist referrals,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call asap,care_management,can family member join care plan call asap,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals,care_management,request care coordination for specialist referrals,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for diabetes,care_management,need a care manager for diabetes,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for arthritis,care_management,need a care manager for arthritis,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care asap,care_management,support for post discharge care asap,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for asthma,care_management,need a care manager for asthma,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care,care_management,support for post discharge care,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program,care_management,how to enroll in chronic care program,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan please,care_management,need nurse callback for medication plan please,C00002,0,care_management__care_for_plan,1.0,False
+support for post discharge care urgently,care_management,support for post discharge care urgently,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call urgently,care_management,how often can care manager call urgently,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for diabetes,care_management,need a care manager for diabetes,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals,care_management,request care coordination for specialist referrals,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call today,care_management,can family member join care plan call today,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals,care_management,request care coordination for specialist referrals,C00002,0,care_management__care_for_plan,1.0,False
+how to enroll in chronic care program urgently,care_management,how to enroll in chronic care program urgently,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+how often can care manager call,care_management,how often can care manager call,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call,care_management,can family member join care plan call,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call asap,care_management,can family member join care plan call asap,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for heart failure,care_management,need a care manager for heart failure,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan urgently,care_management,help with hypertension care plan urgently,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for heart failure please,care_management,need a care manager for heart failure please,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for arthritis,care_management,need a care manager for arthritis,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan urgently,care_management,help with hypertension care plan urgently,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+request care coordination for specialist referrals urgently,care_management,request care coordination for specialist referrals urgently,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for diabetes,care_management,need a care manager for diabetes,C00002,0,care_management__care_for_plan,1.0,False
+can family member join care plan call please,care_management,can family member join care plan call please,C00002,0,care_management__care_for_plan,1.0,False
+need resources for behavioral health support,care_management,need resources for behavioral health support,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+need a care manager for heart failure,care_management,need a care manager for heart failure,C00002,0,care_management__care_for_plan,1.0,False
+need nurse callback for medication plan,care_management,need nurse callback for medication plan,C00002,0,care_management__care_for_plan,1.0,False
+program for diabetes management,care_management,program for diabetes management,C00002,0,care_management__care_for_plan,1.0,False
+help with hypertension care plan,care_management,help with hypertension care plan,C00002,0,care_management__care_for_plan,1.0,False
+reimbursement for visit on 2026-02-02 not received today,claims_status,reimbursement for visit on 2026-02-02 not received today,C00001,0,claims_status__claim_for_is,1.0,False
+claim payment amount looks incorrect,claims_status,claim payment amount looks incorrect,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM1029,claims_status,what is status of claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still under review after 12 days,claims_status,my claim is still under review after 12 days,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM1029,claims_status,what is status of claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM9002,claims_status,what is status of claim clm9002,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM7780,claims_status,can i reopen closed claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM1029 denied,claims_status,why was claim clm1029 denied,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still pending after 12 days,claims_status,my claim is still pending after 12 days,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from april today,claims_status,track my dental claim from april today,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM4431,claims_status,can i reopen closed claim clm4431,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM6654,claims_status,is document uploaded for claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM7780,claims_status,what is status of claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM7780,claims_status,what is status of claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-13 not received,claims_status,reimbursement for visit on 2026-02-13 not received,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM4431 denied asap,claims_status,why was claim clm4431 denied asap,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-01-10 not received,claims_status,reimbursement for visit on 2026-01-10 not received,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-09 not received,claims_status,reimbursement for visit on 2026-02-09 not received,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-01-21 not received,claims_status,reimbursement for visit on 2026-01-21 not received,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from january,claims_status,track my dental claim from january,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still under review after 24 days,claims_status,my claim is still under review after 24 days,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM1029,claims_status,what is status of claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication today,claims_status,need timeline for claim adjudication today,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from may,claims_status,track my dental claim from may,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still failed after 18 days please,claims_status,my claim is still failed after 18 days please,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM1029,claims_status,is document uploaded for claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM9002,claims_status,can i reopen closed claim clm9002,C00001,0,claims_status__claim_for_is,1.0,False
+claim payment amount looks incorrect urgently,claims_status,claim payment amount looks incorrect urgently,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-13 not received,claims_status,reimbursement for visit on 2026-02-13 not received,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from march urgently,claims_status,track my dental claim from march urgently,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM7780 denied,claims_status,why was claim clm7780 denied,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM1029,claims_status,what is status of claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still failed after 18 days please,claims_status,my claim is still failed after 18 days please,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still under review after 7 days,claims_status,my claim is still under review after 7 days,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim asap,claims_status,how to appeal denied claim asap,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM4431 denied,claims_status,why was claim clm4431 denied,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM4431 denied asap,claims_status,why was claim clm4431 denied asap,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM7780 denied,claims_status,why was claim clm7780 denied,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-01-21 not received today,claims_status,reimbursement for visit on 2026-01-21 not received today,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM6654,claims_status,can i reopen closed claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-02 not received,claims_status,reimbursement for visit on 2026-02-02 not received,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM4431 denied,claims_status,why was claim clm4431 denied,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim today,claims_status,how to appeal denied claim today,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM4431 denied,claims_status,why was claim clm4431 denied,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM9002,claims_status,is document uploaded for claim clm9002,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still under review after 12 days,claims_status,my claim is still under review after 12 days,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still failed after 24 days,claims_status,my claim is still failed after 24 days,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still delayed after 18 days,claims_status,my claim is still delayed after 18 days,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM7780,claims_status,is document uploaded for claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from january,claims_status,track my dental claim from january,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM9002 denied,claims_status,why was claim clm9002 denied,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still delayed after 30 days,claims_status,my claim is still delayed after 30 days,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM6654 denied,claims_status,why was claim clm6654 denied,C00001,0,claims_status__claim_for_is,1.0,False
+claim payment amount looks incorrect today,claims_status,claim payment amount looks incorrect today,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM6654,claims_status,is document uploaded for claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM6654,claims_status,is document uploaded for claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-13 not received,claims_status,reimbursement for visit on 2026-02-13 not received,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM1029,claims_status,is document uploaded for claim clm1029,C00001,0,claims_status__claim_for_is,1.0,False
+claim payment amount looks incorrect please,claims_status,claim payment amount looks incorrect please,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM6654,claims_status,can i reopen closed claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM7780 denied,claims_status,why was claim clm7780 denied,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM4431,claims_status,is document uploaded for claim clm4431,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication today,claims_status,need timeline for claim adjudication today,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-02 not received,claims_status,reimbursement for visit on 2026-02-02 not received,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still failed after 12 days,claims_status,my claim is still failed after 12 days,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM7780 asap,claims_status,what is status of claim clm7780 asap,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM4431,claims_status,what is status of claim clm4431,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM9002,claims_status,can i reopen closed claim clm9002,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM1029 denied,claims_status,why was claim clm1029 denied,C00001,0,claims_status__claim_for_is,1.0,False
+need timeline for claim adjudication,claims_status,need timeline for claim adjudication,C00001,0,claims_status__claim_for_is,1.0,False
+what is status of claim CLM7780,claims_status,what is status of claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from february urgently,claims_status,track my dental claim from february urgently,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM9002,claims_status,is document uploaded for claim clm9002,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-01-21 not received,claims_status,reimbursement for visit on 2026-01-21 not received,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-13 not received,claims_status,reimbursement for visit on 2026-02-13 not received,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-02 not received,claims_status,reimbursement for visit on 2026-02-02 not received,C00001,0,claims_status__claim_for_is,1.0,False
+track my dental claim from april today,claims_status,track my dental claim from april today,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-01-21 not received,claims_status,reimbursement for visit on 2026-01-21 not received,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still delayed after 30 days,claims_status,my claim is still delayed after 30 days,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-09 not received,claims_status,reimbursement for visit on 2026-02-09 not received,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still delayed after 30 days,claims_status,my claim is still delayed after 30 days,C00001,0,claims_status__claim_for_is,1.0,False
+why was claim CLM1029 denied,claims_status,why was claim clm1029 denied,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM4431,claims_status,is document uploaded for claim clm4431,C00001,0,claims_status__claim_for_is,1.0,False
+my claim is still pending after 7 days,claims_status,my claim is still pending after 7 days,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim,claims_status,how to appeal denied claim,C00001,0,claims_status__claim_for_is,1.0,False
+how to appeal denied claim urgently,claims_status,how to appeal denied claim urgently,C00001,0,claims_status__claim_for_is,1.0,False
+can i reopen closed claim CLM7780,claims_status,can i reopen closed claim clm7780,C00001,0,claims_status__claim_for_is,1.0,False
+is document uploaded for claim CLM6654,claims_status,is document uploaded for claim clm6654,C00001,0,claims_status__claim_for_is,1.0,False
+reimbursement for visit on 2026-02-13 not received,claims_status,reimbursement for visit on 2026-02-13 not received,C00001,0,claims_status__claim_for_is,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment urgently,eligibility_enrollment,reenroll after missed payment urgently,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment asap,eligibility_enrollment,how to add dependent during enrollment asap,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent today,eligibility_enrollment,coverage start date for dependent today,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment please,eligibility_enrollment,can i change plan tier after enrollment please,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+am i eligible for this plan in ohio urgently,eligibility_enrollment,am i eligible for this plan in ohio urgently,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+am i eligible for this plan in georgia,eligibility_enrollment,am i eligible for this plan in georgia,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification urgently,eligibility_enrollment,documents needed for enrollment verification urgently,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent urgently,eligibility_enrollment,coverage start date for dependent urgently,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification today,eligibility_enrollment,documents needed for enrollment verification today,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment today,eligibility_enrollment,how to add dependent during enrollment today,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+coverage start date for dependent,eligibility_enrollment,coverage start date for dependent,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification asap,eligibility_enrollment,documents needed for enrollment verification asap,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment asap,eligibility_enrollment,how to add dependent during enrollment asap,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification please,eligibility_enrollment,documents needed for enrollment verification please,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+reenroll after missed payment,eligibility_enrollment,reenroll after missed payment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy,eligibility_enrollment,termination date for my old policy,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending,eligibility_enrollment,why is my enrollment application pending,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+effective date for new coverage,eligibility_enrollment,effective date for new coverage,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment asap,eligibility_enrollment,how to add dependent during enrollment asap,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+termination date for my old policy urgently,eligibility_enrollment,termination date for my old policy urgently,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details today,eligibility_enrollment,special enrollment period details today,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment please,eligibility_enrollment,can i change plan tier after enrollment please,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment today,eligibility_enrollment,how to add dependent during enrollment today,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+why is my enrollment application pending please,eligibility_enrollment,why is my enrollment application pending please,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+documents needed for enrollment verification,eligibility_enrollment,documents needed for enrollment verification,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+how to add dependent during enrollment,eligibility_enrollment,how to add dependent during enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+am i eligible for this plan in illinois,eligibility_enrollment,am i eligible for this plan in illinois,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+special enrollment period details,eligibility_enrollment,special enrollment period details,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+can i change plan tier after enrollment,eligibility_enrollment,can i change plan tier after enrollment,C00007,0,eligibility_enrollment__enrollment_for_date_for,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account,login_auth,forgot username for account,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account,login_auth,forgot username for account,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account urgently,login_auth,forgot username for account urgently,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account today,login_auth,forgot username for account today,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts please,login_auth,account locked after failed attempts please,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account,login_auth,forgot username for account,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly urgently,login_auth,session timed out repeatedly urgently,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading today,login_auth,portal page keeps loading today,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account,login_auth,forgot username for account,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account today,login_auth,forgot username for account today,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts urgently,login_auth,account locked after failed attempts urgently,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly asap,login_auth,session timed out repeatedly asap,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts asap,login_auth,account locked after failed attempts asap,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts urgently,login_auth,account locked after failed attempts urgently,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts urgently,login_auth,account locked after failed attempts urgently,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+portal page keeps loading,login_auth,portal page keeps loading,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account urgently,login_auth,forgot username for account urgently,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+forgot username for account,login_auth,forgot username for account,C00004,0,login_auth__not_account_my,1.0,False
+how to update registered mobile number,login_auth,how to update registered mobile number,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone asap,login_auth,otp not received on my phone asap,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please,login_auth,reset my password please,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+account locked after failed attempts,login_auth,account locked after failed attempts,C00004,0,login_auth__not_account_my,1.0,False
+session timed out repeatedly,login_auth,session timed out repeatedly,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+two factor code not working,login_auth,two factor code not working,C00004,0,login_auth__not_account_my,1.0,False
+otp not received on my phone,login_auth,otp not received on my phone,C00004,0,login_auth__not_account_my,1.0,False
+reset my password please today,login_auth,reset my password please today,C00004,0,login_auth__not_account_my,1.0,False
+email verification link expired,login_auth,email verification link expired,C00004,0,login_auth__not_account_my,1.0,False
+unable to login to member portal,login_auth,unable to login to member portal,C00004,0,login_auth__not_account_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card urgently,member_id_card,i lost my member id card urgently,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+id card not visible in app,member_id_card,id card not visible in app,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address urgently,member_id_card,need replacement id card sent to my address urgently,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card today,member_id_card,can i print temporary id card today,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+id card not visible in app,member_id_card,id card not visible in app,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address please,member_id_card,need replacement id card sent to my address please,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card urgently,member_id_card,update mailing address for id card urgently,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+id card not visible in app asap,member_id_card,id card not visible in app asap,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable,member_id_card,member id number not readable,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card,member_id_card,can i print temporary id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+my dependent id card has wrong name,member_id_card,my dependent id card has wrong name,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+how long for new id card delivery,member_id_card,how long for new id card delivery,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email urgently,member_id_card,share id card by email urgently,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+member id number not readable asap,member_id_card,member id number not readable asap,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card today,member_id_card,update mailing address for id card today,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+can i print temporary id card today,member_id_card,can i print temporary id card today,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to download digital id card,member_id_card,how to download digital id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+update mailing address for id card,member_id_card,update mailing address for id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+share id card by email,member_id_card,share id card by email,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address,member_id_card,need replacement id card sent to my address,C00003,0,member_id_card__card_id_card_my,1.0,False
+need replacement id card sent to my address urgently,member_id_card,need replacement id card sent to my address urgently,C00003,0,member_id_card__card_id_card_my,1.0,False
+i lost my member id card,member_id_card,i lost my member id card,C00003,0,member_id_card__card_id_card_my,1.0,False
+id card not visible in app,member_id_card,id card not visible in app,C00003,0,member_id_card__card_id_card_my,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for metformin,pharmacy_rx,90 day refill eligibility for metformin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near atlanta,pharmacy_rx,find in-network pharmacy near atlanta,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for humira,pharmacy_rx,90 day refill eligibility for humira,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for ozempic is too high asap,pharmacy_rx,copay for ozempic is too high asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX1009,pharmacy_rx,need refill for prescription rx1009,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for atorvastatin,pharmacy_rx,90 day refill eligibility for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX8890,pharmacy_rx,need refill for prescription rx8890,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for atorvastatin,pharmacy_rx,can i switch to generic for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near atlanta asap,pharmacy_rx,find in-network pharmacy near atlanta asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for atorvastatin,pharmacy_rx,can i switch to generic for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for atorvastatin,pharmacy_rx,90 day refill eligibility for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is lisinopril covered in formulary,pharmacy_rx,is lisinopril covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX7210,pharmacy_rx,need refill for prescription rx7210,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for ozempic urgently,pharmacy_rx,pharmacy says prior auth needed for ozempic urgently,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX2311,pharmacy_rx,need refill for prescription rx2311,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for lisinopril,pharmacy_rx,90 day refill eligibility for lisinopril,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near atlanta,pharmacy_rx,find in-network pharmacy near atlanta,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for atorvastatin,pharmacy_rx,90 day refill eligibility for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for lisinopril is too high,pharmacy_rx,copay for lisinopril is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX7210,pharmacy_rx,need refill for prescription rx7210,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for atorvastatin today,pharmacy_rx,90 day refill eligibility for atorvastatin today,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX5418,pharmacy_rx,need refill for prescription rx5418,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near miami,pharmacy_rx,find in-network pharmacy near miami,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for lisinopril,pharmacy_rx,90 day refill eligibility for lisinopril,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for ozempic is too high,pharmacy_rx,copay for ozempic is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX2311 today,pharmacy_rx,need refill for prescription rx2311 today,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for atorvastatin,pharmacy_rx,pharmacy says prior auth needed for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is atorvastatin covered in formulary,pharmacy_rx,is atorvastatin covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for humira is too high,pharmacy_rx,copay for humira is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for ozempic asap,pharmacy_rx,90 day refill eligibility for ozempic asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near miami asap,pharmacy_rx,find in-network pharmacy near miami asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for atorvastatin,pharmacy_rx,pharmacy says prior auth needed for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for humira is too high,pharmacy_rx,copay for humira is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for atorvastatin,pharmacy_rx,pharmacy says prior auth needed for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for metformin,pharmacy_rx,90 day refill eligibility for metformin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX8890,pharmacy_rx,need refill for prescription rx8890,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX7210 urgently,pharmacy_rx,need refill for prescription rx7210 urgently,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for atorvastatin,pharmacy_rx,90 day refill eligibility for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX2311,pharmacy_rx,need refill for prescription rx2311,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for atorvastatin is too high,pharmacy_rx,copay for atorvastatin is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX5418 today,pharmacy_rx,need refill for prescription rx5418 today,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy please,pharmacy_rx,how to transfer prescription to another pharmacy please,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for humira,pharmacy_rx,90 day refill eligibility for humira,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription please,pharmacy_rx,status of mail order prescription please,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for lisinopril is too high,pharmacy_rx,copay for lisinopril is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX1009,pharmacy_rx,need refill for prescription rx1009,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for metformin,pharmacy_rx,can i switch to generic for metformin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+copay for lisinopril is too high,pharmacy_rx,copay for lisinopril is too high,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is metformin covered in formulary,pharmacy_rx,is metformin covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for metformin,pharmacy_rx,can i switch to generic for metformin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is ozempic covered in formulary,pharmacy_rx,is ozempic covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for atorvastatin,pharmacy_rx,can i switch to generic for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy please,pharmacy_rx,prescription claim rejected at pharmacy please,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near chicago,pharmacy_rx,find in-network pharmacy near chicago,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is ozempic covered in formulary,pharmacy_rx,is ozempic covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near miami,pharmacy_rx,find in-network pharmacy near miami,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription asap,pharmacy_rx,status of mail order prescription asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+prescription claim rejected at pharmacy,pharmacy_rx,prescription claim rejected at pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy,pharmacy_rx,how to transfer prescription to another pharmacy,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy asap,pharmacy_rx,how to transfer prescription to another pharmacy asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for lisinopril,pharmacy_rx,can i switch to generic for lisinopril,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is atorvastatin covered in formulary,pharmacy_rx,is atorvastatin covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for ozempic,pharmacy_rx,pharmacy says prior auth needed for ozempic,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+can i switch to generic for lisinopril today,pharmacy_rx,can i switch to generic for lisinopril today,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+90 day refill eligibility for ozempic,pharmacy_rx,90 day refill eligibility for ozempic,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pharmacy says prior auth needed for atorvastatin,pharmacy_rx,pharmacy says prior auth needed for atorvastatin,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near dallas,pharmacy_rx,find in-network pharmacy near dallas,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+status of mail order prescription,pharmacy_rx,status of mail order prescription,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+how to transfer prescription to another pharmacy asap,pharmacy_rx,how to transfer prescription to another pharmacy asap,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX7210,pharmacy_rx,need refill for prescription rx7210,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+need refill for prescription RX8890,pharmacy_rx,need refill for prescription rx8890,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is humira covered in formulary,pharmacy_rx,is humira covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+is lisinopril covered in formulary,pharmacy_rx,is lisinopril covered in formulary,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+find in-network pharmacy near atlanta urgently,pharmacy_rx,find in-network pharmacy near atlanta urgently,C00006,0,pharmacy_rx__prescription_for_to,1.0,False
+pre auth denied what can i do today,prior_authorization,pre auth denied what can i do today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for mri,prior_authorization,need prior auth for mri,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take urgently,prior_authorization,how long does pre auth approval take urgently,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth please,prior_authorization,does this medication need pre auth please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-02-02,prior_authorization,urgent pre auth for procedure on 2026-02-02,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-02-09,prior_authorization,urgent pre auth for procedure on 2026-02-09,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for physical therapy,prior_authorization,doctor asked for prior authorization for physical therapy,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes please,prior_authorization,resubmit prior auth with new clinical notes please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status asap,prior_authorization,who can check pre auth status asap,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status today,prior_authorization,who can check pre auth status today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-01-10,prior_authorization,urgent pre auth for procedure on 2026-01-10,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents please,prior_authorization,where to submit prior authorization documents please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do please,prior_authorization,pre auth denied what can i do please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do asap,prior_authorization,pre auth denied what can i do asap,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-02-09,prior_authorization,urgent pre auth for procedure on 2026-02-09,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA1001,prior_authorization,status of prior authorization request pa1001,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth today,prior_authorization,does this medication need pre auth today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA9920,prior_authorization,status of prior authorization request pa9920,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA2250,prior_authorization,status of prior authorization request pa2250,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for mental health visit,prior_authorization,doctor asked for prior authorization for mental health visit,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for mental health visit,prior_authorization,need prior auth for mental health visit,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for ct scan,prior_authorization,need prior auth for ct scan,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-01-10,prior_authorization,urgent pre auth for procedure on 2026-01-10,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for physical therapy please,prior_authorization,need prior auth for physical therapy please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for physical therapy,prior_authorization,need prior auth for physical therapy,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do please,prior_authorization,pre auth denied what can i do please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for ct scan,prior_authorization,doctor asked for prior authorization for ct scan,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes please,prior_authorization,resubmit prior auth with new clinical notes please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for physical therapy,prior_authorization,need prior auth for physical therapy,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-01-21,prior_authorization,urgent pre auth for procedure on 2026-01-21,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for ct scan,prior_authorization,need prior auth for ct scan,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for mental health visit,prior_authorization,doctor asked for prior authorization for mental health visit,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA1049,prior_authorization,status of prior authorization request pa1049,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+where to submit prior authorization documents,prior_authorization,where to submit prior authorization documents,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA2250,prior_authorization,status of prior authorization request pa2250,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for mri today,prior_authorization,doctor asked for prior authorization for mri today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for telehealth,prior_authorization,doctor asked for prior authorization for telehealth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+who can check pre auth status,prior_authorization,who can check pre auth status,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes today,prior_authorization,resubmit prior auth with new clinical notes today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do please,prior_authorization,pre auth denied what can i do please,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA1049,prior_authorization,status of prior authorization request pa1049,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+resubmit prior auth with new clinical notes,prior_authorization,resubmit prior auth with new clinical notes,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for telehealth,prior_authorization,doctor asked for prior authorization for telehealth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+pre auth denied what can i do,prior_authorization,pre auth denied what can i do,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-01-10,prior_authorization,urgent pre auth for procedure on 2026-01-10,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+need prior auth for mri,prior_authorization,need prior auth for mri,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+does this medication need pre auth,prior_authorization,does this medication need pre auth,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for mri,prior_authorization,doctor asked for prior authorization for mri,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+urgent pre auth for procedure on 2026-02-13 today,prior_authorization,urgent pre auth for procedure on 2026-02-13 today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+status of prior authorization request PA3303 today,prior_authorization,status of prior authorization request pa3303 today,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for physical therapy,prior_authorization,doctor asked for prior authorization for physical therapy,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+doctor asked for prior authorization for physical therapy,prior_authorization,doctor asked for prior authorization for physical therapy,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+how long does pre auth approval take,prior_authorization,how long does pre auth approval take,C00005,0,prior_authorization__auth_pre_auth_pre,1.0,False
+closest in-network lab around chicago,provider_search,closest in-network lab around chicago,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for cardiologist,provider_search,search specialist directory for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for orthopedic,provider_search,search specialist directory for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+find in-network cardiologist near miami,provider_search,find in-network cardiologist near miami,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 33101,provider_search,provider list for zip code 33101,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around miami,provider_search,closest in-network lab around miami,C00010,0,provider_search__for_in_network,1.0,False
+is dr garcia in network for my plan,provider_search,is dr garcia in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+is dr johnson in network for my plan,provider_search,is dr johnson in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around dallas,provider_search,closest in-network lab around dallas,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 33101,provider_search,provider list for zip code 33101,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for dermatologist,provider_search,find telehealth provider for dermatologist,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for pediatrician,provider_search,search specialist directory for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around atlanta,provider_search,closest in-network lab around atlanta,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for orthopedic,provider_search,search specialist directory for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients today,provider_search,which clinics are accepting new patients today,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for orthopedic,provider_search,find telehealth provider for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+find in-network neurologist near atlanta today,provider_search,find in-network neurologist near atlanta today,C00010,0,provider_search__for_in_network,1.0,False
+need female pediatrician with evening hours,provider_search,need female pediatrician with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in atlanta that accept my plan,provider_search,show hospitals in atlanta that accept my plan,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for dermatologist,provider_search,search specialist directory for dermatologist,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around austin,provider_search,closest in-network lab around austin,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for pediatrician,provider_search,find telehealth provider for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around austin asap,provider_search,closest in-network lab around austin asap,C00010,0,provider_search__for_in_network,1.0,False
+is dr lee in network for my plan,provider_search,is dr lee in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around dallas,provider_search,closest in-network lab around dallas,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in miami that accept my plan urgently,provider_search,show hospitals in miami that accept my plan urgently,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for neurologist,provider_search,find telehealth provider for neurologist,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for orthopedic please,provider_search,search specialist directory for orthopedic please,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for cardiologist,provider_search,search specialist directory for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for pediatrician,provider_search,search specialist directory for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+find in-network dermatologist near chicago,provider_search,find in-network dermatologist near chicago,C00010,0,provider_search__for_in_network,1.0,False
+is dr johnson in network for my plan,provider_search,is dr johnson in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+find in-network pediatrician near atlanta,provider_search,find in-network pediatrician near atlanta,C00010,0,provider_search__for_in_network,1.0,False
+need female cardiologist with evening hours,provider_search,need female cardiologist with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for neurologist,provider_search,search specialist directory for neurologist,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for cardiologist,provider_search,search specialist directory for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+find in-network pediatrician near chicago,provider_search,find in-network pediatrician near chicago,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for dermatologist,provider_search,search specialist directory for dermatologist,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 75201,provider_search,provider list for zip code 75201,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 75201,provider_search,provider list for zip code 75201,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around atlanta,provider_search,closest in-network lab around atlanta,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in atlanta that accept my plan today,provider_search,show hospitals in atlanta that accept my plan today,C00010,0,provider_search__for_in_network,1.0,False
+is dr garcia in network for my plan,provider_search,is dr garcia in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for pediatrician,provider_search,find telehealth provider for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+is dr garcia in network for my plan urgently,provider_search,is dr garcia in network for my plan urgently,C00010,0,provider_search__for_in_network,1.0,False
+need female pediatrician with evening hours,provider_search,need female pediatrician with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around dallas asap,provider_search,closest in-network lab around dallas asap,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for pediatrician,provider_search,search specialist directory for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 33101,provider_search,provider list for zip code 33101,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for orthopedic,provider_search,find telehealth provider for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+need female orthopedic with evening hours,provider_search,need female orthopedic with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 60611,provider_search,provider list for zip code 60611,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for dermatologist,provider_search,find telehealth provider for dermatologist,C00010,0,provider_search__for_in_network,1.0,False
+need female neurologist with evening hours asap,provider_search,need female neurologist with evening hours asap,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for orthopedic,provider_search,find telehealth provider for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in atlanta that accept my plan please,provider_search,show hospitals in atlanta that accept my plan please,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients please,provider_search,which clinics are accepting new patients please,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for neurologist,provider_search,search specialist directory for neurologist,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 60611,provider_search,provider list for zip code 60611,C00010,0,provider_search__for_in_network,1.0,False
+is dr patel in network for my plan today,provider_search,is dr patel in network for my plan today,C00010,0,provider_search__for_in_network,1.0,False
+need female orthopedic with evening hours,provider_search,need female orthopedic with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for neurologist,provider_search,find telehealth provider for neurologist,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in atlanta that accept my plan,provider_search,show hospitals in atlanta that accept my plan,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for dermatologist urgently,provider_search,find telehealth provider for dermatologist urgently,C00010,0,provider_search__for_in_network,1.0,False
+find in-network pediatrician near atlanta please,provider_search,find in-network pediatrician near atlanta please,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+show hospitals in chicago that accept my plan,provider_search,show hospitals in chicago that accept my plan,C00010,0,provider_search__for_in_network,1.0,False
+need female dermatologist with evening hours,provider_search,need female dermatologist with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for pediatrician,provider_search,search specialist directory for pediatrician,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around dallas,provider_search,closest in-network lab around dallas,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 75201,provider_search,provider list for zip code 75201,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 75201,provider_search,provider list for zip code 75201,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for cardiologist,provider_search,search specialist directory for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around dallas,provider_search,closest in-network lab around dallas,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for orthopedic,provider_search,find telehealth provider for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for cardiologist,provider_search,find telehealth provider for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+is dr johnson in network for my plan,provider_search,is dr johnson in network for my plan,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around atlanta,provider_search,closest in-network lab around atlanta,C00010,0,provider_search__for_in_network,1.0,False
+which clinics are accepting new patients,provider_search,which clinics are accepting new patients,C00010,0,provider_search__for_in_network,1.0,False
+need female cardiologist with evening hours,provider_search,need female cardiologist with evening hours,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 30301,provider_search,provider list for zip code 30301,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for orthopedic,provider_search,search specialist directory for orthopedic,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+provider list for zip code 60611,provider_search,provider list for zip code 60611,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for cardiologist,provider_search,search specialist directory for cardiologist,C00010,0,provider_search__for_in_network,1.0,False
+search specialist directory for dermatologist,provider_search,search specialist directory for dermatologist,C00010,0,provider_search__for_in_network,1.0,False
+find in-network cardiologist near chicago,provider_search,find in-network cardiologist near chicago,C00010,0,provider_search__for_in_network,1.0,False
+need urgent care center in network,provider_search,need urgent care center in network,C00010,0,provider_search__for_in_network,1.0,False
+closest in-network lab around atlanta please,provider_search,closest in-network lab around atlanta please,C00010,0,provider_search__for_in_network,1.0,False
+find telehealth provider for cardiologist urgently,provider_search,find telehealth provider for cardiologist urgently,C00010,0,provider_search__for_in_network,1.0,False
